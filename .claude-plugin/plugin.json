@@ -1,0 +1,43 @@
+{
+  "name": "theo",
+  "displayName": "Theo",
+  "version": "1.0.0",
+  "description": "Audit a website you have, get three designs for a new one and have Theo build it, or change the Theo site you already run, all from a conversation.",
+  "author": {
+    "name": "Finale Labs, Inc.",
+    "email": "team@theo.site",
+    "url": "https://theo.site"
+  },
+  "homepage": "https://theo.site",
+  "license": "Apache-2.0",
+  "keywords": [
+    "website builder",
+    "AI website builder",
+    "site builder",
+    "website maker",
+    "small business website",
+    "business website",
+    "local business website",
+    "website for my business",
+    "build a website",
+    "create a website",
+    "make a website",
+    "new website",
+    "website design",
+    "web design",
+    "website redesign",
+    "website audit",
+    "website review",
+    "website analysis",
+    "edit my website",
+    "update my website",
+    "what to fix on my website",
+    "website losing customers",
+    "website for a new business",
+    "get a website built"
+  ],
+  "icon": "./assets/logo.png",
+  "supportUrl": "https://theo.site/contact-us",
+  "privacyPolicyUrl": "https://theo.site/privacy-policy",
+  "termsOfServiceUrl": "https://theo.site/terms-of-service"
+}
